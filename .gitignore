@@ -1,0 +1,31 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+
+# Backups and temporary tests
+backup/
+tool-test/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*secret*
+*credentials*
+google-services.json
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
